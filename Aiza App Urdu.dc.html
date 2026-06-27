@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="design_doc_mode" content="canvas">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; -webkit-font-smoothing: antialiased; }
+  body { margin: 0; font-family: 'Noto Naskh Arabic','Nunito', sans-serif; }
+  @keyframes aiza-spin { to { transform: rotate(360deg); } }
+  @keyframes aiza-ring { 0% { transform: scale(.55); opacity:.7; } 100% { transform: scale(1.5); opacity:0; } }
+  @keyframes aiza-wave { 0%,100% { transform: scaleY(.3); } 50% { transform: scaleY(1); } }
+</style>
+</helmet>
+
+<template id="__bundler_thumbnail">
+  <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+    <rect width="400" height="400" rx="64" fill="#FBF4EC"/>
+    <circle cx="200" cy="180" r="84" fill="#F6E0C5"/>
+    <path d="M200 112c-30 0-50 22-50 52 0 18 9 33 23 42v18h54v-18c14-9 23-24 23-42 0-30-20-52-50-52z" fill="#fff" stroke="#0E5B63" stroke-width="7"/>
+    <circle cx="184" cy="170" r="6" fill="#3A352F"/>
+    <circle cx="216" cy="170" r="6" fill="#3A352F"/>
+    <path d="M186 192c8 7 20 7 28 0" stroke="#3A352F" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <rect x="150" y="296" width="100" height="20" rx="10" fill="#E8836F"/>
+    <rect x="168" y="330" width="64" height="14" rx="7" fill="#EADFCD"/>
+  </svg>
+</template>
+
+<div style="position:absolute; left:60px; top:60px; width:384px;">
+  <div data-drags-parent="1" style="font:700 13px 'Noto Naskh Arabic','Nunito'; letter-spacing:.06em; text-transform:uppercase; color:#A39A8C; margin:0 0 14px 6px;">01 · ہوم</div>
+  <div data-screen-label="Home" data-document-role="page" data-label="Home" style="width:384px; height:1390px; background:#FBF4EC; border-radius:46px; overflow:hidden; position:relative; box-shadow:0 22px 60px rgba(58,53,47,.16); border:1px solid rgba(58,53,47,.05);">
+    <div style="height:46px; display:flex; align-items:center; justify-content:space-between; padding:0 30px 0 34px;">
+      <span style="font:800 15px 'Noto Naskh Arabic','Nunito'; color:#3A352F;">9:41</span>
+      <svg width="68" height="13" viewBox="0 0 68 13" fill="#3A352F"><rect x="0" y="7" width="3" height="6" rx="1"/><rect x="5" y="4.5" width="3" height="8.5" rx="1"/><rect x="10" y="2" width="3" height="11" rx="1"/><rect x="15" y="0" width="3" height="13" rx="1"/><path d="M24 4.4c2.7-2.1 6.3-2.1 9 0M26 6.8c1.4-1.1 3.2-1.1 4.6 0" stroke="#3A352F" stroke-width="1.4" fill="none" stroke-linecap="round"/><circle cx="28.3" cy="9.3" r="1.1"/><rect x="48" y="1.6" width="15" height="9" rx="2.6" fill="none" stroke="#3A352F" stroke-width="1.3"/><rect x="49.8" y="3.4" width="9" height="5.4" rx="1.2"/><rect x="64" y="4.4" width="1.6" height="3.6" rx=".8"/></svg>
+    </div>
+    <div style="height:calc(100% - 46px); direction:rtl; display:flex; flex-direction:column;">
+      <div style="flex:1; overflow:hidden; padding:6px 22px 0;">
+        <h1 style="margin:20px 0 0; font:800 25px/1.8 'Noto Nastaliq Urdu','Noto Naskh Arabic','Nunito'; color:#3A352F; letter-spacing:-.01em;">عایزہ میں خوش آمدید</h1>
+        <p style="margin:20px 0 0; font:600 16px 'Noto Naskh Arabic','Nunito'; color:#8A8178;">آپ کا ذاتی ذہنی صحت کا ساتھی۔ کسی بھی وقت، کہیں بھی آپ کی معاونت کے لیے دستیاب۔</p>
+        <div style="margin-top:24px; border-radius:24px; padding:22px; position:relative; overflow:hidden; background:linear-gradient(135deg,#0E5B63,#3E9098); box-shadow:0 14px 30px rgba(14,91,99,.28);">
+          <h2 style="margin:0; font:800 21px 'Noto Naskh Arabic','Nunito'; color:#fff;">اپنا سفر شروع کریں</h2>
+          <p style="margin:5px 0 0; font:600 14.5px 'Noto Naskh Arabic','Nunito'; color:rgba(255,255,255,.85);">جب بھی آپ کو معاونت کی ضرورت ہو عایزہ سے بات کریں۔</p>
+          <button style="margin-top:18px; border:none; cursor:pointer; height:42px; border-radius:21px; background:#E8836F; color:#fff; font:800 14.5px 'Noto Naskh Arabic','Nunito'; padding:0 20px; box-shadow:0 8px 18px rgba(232,131,111,.4);">شروع کریں</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</x-dc>
+</body>
+</html>
